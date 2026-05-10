@@ -1,0 +1,178 @@
+{
+  "nav": {
+    "shop": "متجر التكييفات",
+    "installation": "خدمة التركيب",
+    "howItWorks": "كيف نعمل",
+    "support": "الدعم"
+  },
+  "hero": {
+    "headline": "توصيل وتركيب سريع خلال 24-48 ساعة",
+    "sub": "تكييفات مستوردة بجودة عالية. معاينة مجانية. ضمان شامل.",
+    "browseButton": "تسوق المنتجات",
+    "quoteButton": "احصل على عرض سعر",
+    "badge1": "أفضل الماركات",
+    "badge2": "توصيل خلال 48 ساعة",
+    "badge3": "ضمان معتمد"
+  },
+  "filter": {
+    "title": "اعثر على التكييف المثالي",
+    "roomSize": "مساحة الغرفة",
+    "budget": "الميزانية",
+    "acType": "نوع التكييف",
+    "horsepower": "القدرة",
+    "searchButton": "بحث عن التكييف",
+    "small": "أقل من 15 م²",
+    "medium": "15-25 م²",
+    "large": "25-40 م²",
+    "xlarge": "أكثر من 40 م²",
+    "budgetLow": "تحت 5000 جنيه",
+    "budgetMid": "5000-10000 جنيه",
+    "budgetHigh": "أكثر من 10000 جنيه",
+    "split": "سبليت",
+    "window": "شباك",
+    "cassette": "كاسيت",
+    "all": "الكل",
+    "hp1": "1 حصان",
+    "hp15": "1.5 حصان",
+    "hp2": "2 حصان",
+    "hp225": "2.25 حصان",
+    "hp3": "3 حصان"
+  },
+  "featured": {
+    "title": "المنتجات المميزة",
+    "viewAll": "عرض الكل"
+  },
+  "howItWorks": {
+    "title": "كيف نعمل",
+    "step1Title": "اطلب تكييفك",
+    "step1Desc": "اختر الموديل المناسب من مجموعتنا المتنوعة",
+    "step2Title": "تحديد الموعد",
+    "step2Desc": "نتصل بك لتحديد موعد المعاينة والتركيب",
+    "step3Title": "تركيب في 24-48 ساعة",
+    "step3Desc": "استمتع بهواء بارد مع تركيبنا الاحترافي"
+  },
+  "installation": {
+    "title": "خدمة التركيب",
+    "subtitle": "نقدم لك أفضل خدمات التركيب",
+    "feature1": "فنيين HVAC محترفين",
+    "feature2": "ضمان عام على أعمال التركيب",
+    "feature3": "استخدام أفضل خامات المواسير",
+    "feature4": "نظافة الموقع"
+  },
+  "testimonials": {
+    "title": "ماذا يقول عملاؤنا"
+  },
+  "serviceArea": {
+    "title": "مناطق الخدمة",
+    "checkAvailability": "تحقق من التوفر",
+    "checkMessage": "أريد التحقق من التوفر في منطقة معينة"
+  },
+  "cta": {
+    "title": "جاهز للحصول على الراحة؟",
+    "subtitle": "اطلب تكييفك الآن واستلم في أسرع وقت",
+    "button": "اطلب الآن"
+  },
+  "shop": {
+    "title": "متجر التكييفات",
+    "filters": "الفلاتر",
+    "sortNewest": "الأحدث",
+    "sortPriceLow": "السعر: الأقل",
+    "sortPriceHigh": "السعر: الأعلى",
+    "sortPopular": "الأكثر طلباً",
+    "inStock": "متوفر فقط",
+    "noProducts": "لا توجد منتجات",
+    "loadMore": "تحميل المزيد"
+  },
+  "product": {
+    "buyNow": "اطلب الآن عبر واتساب",
+    "paymentHint": "الدفع كاش عند الاستلام متاح لجميع الطلبات",
+    "specifications": "المواصفات",
+    "description": "الوصف",
+    "relatedProducts": "منتجات مشابهة",
+    "coolingCapacity": "سعة التبريد",
+    "energyRating": "كفاءة الطاقة",
+    "type": "النوع",
+    "origin": "بلد المنشأ",
+    "warranty": "الضمان",
+    "outOfStock": "عذراً، المنتج غير متوفر"
+  },
+  "condition": {
+    "excellent": "ممتازة",
+    "veryGood": "جيد جداً",
+    "good": "جيد"
+  },
+  "dashboard": {
+    "overview": "نظرة عامة",
+    "products": "المنتجات",
+    "brands": "الماركات",
+    "whatsapp": "أرقام الواتساب",
+    "admins": "المسؤولين",
+    "changePassword": "تغيير كلمة المرور",
+    "logout": "تسجيل الخروج",
+    "totalProducts": "إجمالي المنتجات",
+    "activeBrands": "الماركات النشطة",
+    "whatsappNumbers": "أرقام الواتساب",
+    "outOfStock": "منتجات نفذت",
+    "addNew": "إضافة جديد",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "brand": "الماركة",
+    "horsepower": "القدرة",
+    "price": "السعر",
+    "discountPrice": "سعر الخصم",
+    "condition": "الحالة",
+    "stock": "المخزون",
+    "featured": "مميز",
+    "actions": "الإجراءات",
+    "nameAr": "الاسم بالعربية",
+    "nameEn": "الاسم بالإنجليزية",
+    "descriptionAr": "الوصف بالعربية",
+    "descriptionEn": "الوصف بالإنجليزية",
+    "images": "الصور",
+    "uploadImages": "رفع الصور",
+    "mainImage": "الصورة الرئيسية",
+    "specifications": "المواصفات",
+    "inStock": "متوفر",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "superadmin": "مدير عام",
+    "admin": "مدير",
+    "createdBy": "تم بواسطة",
+    "addAdmin": "إضافة مسؤول",
+    "generatePassword": "توليد كلمة سر",
+    "currentPassword": "كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "passwordChanged": "تم تغيير كلمة المرور بنجاح",
+    "cannotDeleteSelf": "لا يمكنك حذف نفسك",
+    "cannotDeleteSuperadmin": "لا يمكنك حذف مسؤول عام",
+    "cannotDeactivateSelf": "لا يمكنك إلغاء تفعيل نفسك",
+    "whatsappNote": "سيتم استخدام هذه الأرقام في توجيه طلبات العملاء تلقائياً",
+    "saveAll": "حفظ الكل",
+    "addNumber": "إضافة رقم",
+    "label": "التسمية",
+    "number": "الرقم"
+  },
+  "login": {
+    "title": "تسجيل دخول المسؤول",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "rememberMe": "تذكرني",
+    "submit": "دخول",
+    "rateLimitHint": "المحاولات مقيدة خلال 15 دقيقة",
+    "invalidCredentials": "البيانات المدخلة غير صحيحة"
+  },
+  "footer": {
+    "rights": "جميع الحقوق محفوظة"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "تم بنجاح",
+    "search": "بحث",
+    "egp": "جنيه"
+  }
+}
