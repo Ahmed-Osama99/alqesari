@@ -30,13 +30,19 @@ if (process.env.NODE_ENV !== "production") {
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   max: 100,
-  message: { success: false, message: "Too many requests, please try again later." },
+  message: {
+    success: false,
+    message: "Too many requests, please try again later.",
+  },
 });
 
 const authLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   max: 10,
-  message: { success: false, message: "Too many login attempts, please try again in 15 minutes." },
+  message: {
+    success: false,
+    message: "Too many login attempts, please try again in 15 minutes.",
+  },
 });
 
 app.use("/api/", limiter);
@@ -51,4 +57,8 @@ app.use("/api/admins", adminRoutes);
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+if (process.env.NODE_ENV !== "production") {
+  app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+}
+
+module.exports = app;
