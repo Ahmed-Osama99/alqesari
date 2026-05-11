@@ -10,7 +10,7 @@ const settingsSchema = new mongoose.Schema(
       },
     ],
     currentWhatsappIndex: { type: Number, default: 0 },
-    siteNameAr: { type: String, default: "???????" },
+    siteNameAr: { type: String, default: "القصيري" },
     siteNameEn: { type: String, default: "Al Qesari" },
   },
   { timestamps: true }
